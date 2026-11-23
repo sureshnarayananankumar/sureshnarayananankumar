@@ -158,11 +158,44 @@ Result: **−40% manual review effort** on the RABT platform.
 <p align="center"><img src="assets/divider.svg" width="100%" alt=""/></p>
 
 <a name="projects"></a>
+## 🌟 Spotlight · AI-Powered Data Engineering Copilot
+
+<div align="center">
+
+<a href="https://sureshnarayananankumar.github.io/ai-powered-data-engineering-copilot/"><img src="https://github.com/sureshnarayananankumar/ai-powered-data-engineering-copilot/raw/main/docs/banner.svg" alt="AI-Powered Data Engineering Copilot" width="100%"/></a>
+
+<a href="https://sureshnarayananankumar.github.io/ai-powered-data-engineering-copilot/"><img src="https://img.shields.io/badge/▶_Live_demo-8b5cf6?style=for-the-badge" alt="Live demo"/></a>
+<a href="https://github.com/sureshnarayananankumar/ai-powered-data-engineering-copilot"><img src="https://img.shields.io/badge/Source_code-181717?style=for-the-badge&logo=github" alt="Source code"/></a>
+
+<a href="https://sureshnarayananankumar.github.io/ai-powered-data-engineering-copilot/"><img src="https://github.com/sureshnarayananankumar/ai-powered-data-engineering-copilot/raw/main/docs/demo.gif" alt="Copilot demo: agent trace, SQL guardrails, chart and Airflow triage" width="90%"/></a>
+
+<sub>👆 Click to try it. Five LangGraph agents (SQL · Docs · dbt · Data quality · Pipeline) run in your browser on sample data.</sub>
+
+</div>
+
+<details>
+<summary><b>🧩 What makes it different</b> · click to expand</summary>
+<br/>
+
+| | |
+|---|---|
+| 🧭 **Agentic routing** | LangGraph router → specialist agent, shown live as an animated agent trace |
+| 🛡️ **Guardrails first** | sqlglot SQL guard: read-only, known tables, schema allowlist, row limit; Run is always a human click |
+| 📚 **Grounded answers** | RAG answers cite file › section and refuse to guess when nothing matches |
+| 🛠️ **Incident triage** | Airflow log → DAG › task, evidence, likely cause; retry/clear locked behind approval |
+| 🎨 **Front-end AI** | Angular 19 signals, typing replies, guardrail checklist, chart/table toggle, dark/light themes |
+| ✅ **Tested** | 33 backend + 8 frontend tests, CI and auto-deploy to GitHub Pages |
+
+</details>
+
 ## 🚀 Featured projects
 
 <sub>👆 Every card is clickable</sub>
 
 <table>
+<tr>
+<td colspan="2" align="center"><a href="https://sureshnarayananankumar.github.io/ai-powered-data-engineering-copilot/"><img src="assets/card-de-copilot.svg" width="50%" alt="AI-Powered Data Engineering Copilot"/></a></td>
+</tr>
 <tr>
 <td width="50%"><a href="https://github.com/sureshnarayananankumar/dataops-ai-assistant"><img src="assets/card-dataops.svg" width="100%" alt="DataOps AI Assistant"/></a></td>
 <td width="50%"><a href="https://github.com/sureshnarayananankumar/hr-ats"><img src="assets/card-hrats.svg" width="100%" alt="HR ATS"/></a></td>
@@ -174,6 +207,14 @@ Result: **−40% manual review effort** on the RABT platform.
 </table>
 
 #### 🔎 Deep dives
+
+<details>
+<summary><b>🧭 AI-Powered Data Engineering Copilot</b> · agentic GenAI with guardrails · <a href="https://sureshnarayananankumar.github.io/ai-powered-data-engineering-copilot/">live demo</a></summary>
+<br/>
+
+Ask in plain English and a LangGraph router picks the right specialist: SQL, docs (RAG), dbt, data quality or Airflow pipeline. SQL is parsed by a sqlglot guard before it can run, answers cite their sources, and anything that could change data needs a human click. Built with Angular 19, FastAPI, LangGraph, OpenAI, Snowflake and dbt. <a href="https://github.com/sureshnarayananankumar/ai-powered-data-engineering-copilot">Source</a>.
+
+</details>
 
 <details>
 <summary><b>🧠 DataOps AI Assistant</b> · Agentic RAG with self-checking answers</summary>
