@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="340" viewBox="0 0 900 340" role="img" aria-label="CodeAtlas AI: animated hybrid RAG pipeline, supervised agents with human approval, and the CI retrieval benchmark">
+<style>
+text{font-family:-apple-system,'Segoe UI',Helvetica,Arial,sans-serif}
+.h{fill:#E6EDF3;font-size:30px;font-weight:800}
+.s{fill:#8B949E;font-size:14px}
+.k{font-size:11px;font-weight:700;letter-spacing:.08em}
+.n{fill:#E6EDF3;font-size:12px;font-weight:700}
+.m{fill:#8B949E;font-size:10.5px}
+.b{fill:#8B949E;font-size:11px}
+.bv{fill:#E6EDF3;font-size:11px;font-weight:700}
+.node{fill:#161B22;stroke:#30363D;stroke-width:1.2}
+.lnk{stroke:#30363D;stroke-width:2;fill:none}
+.run{stroke-dasharray:5 7;animation:d 1.1s linear infinite}
+@keyframes d{to{stroke-dashoffset:-24}}
+.pop{animation:p 6s ease-in-out infinite}
+@keyframes p{0%,55%{opacity:.25}65%,92%{opacity:1}100%{opacity:.25}}
+@media (prefers-reduced-motion:reduce){.run,.pop{animation:none}.pop{opacity:1}}
+</style>
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0D1117"/><stop offset="1" stop-color="#0B1A2B"/></linearGradient>
+  <linearGradient id="ac" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#2F81F7"/><stop offset="1" stop-color="#3FB950"/></linearGradient>
+  <linearGradient id="vi" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#A371F7"/><stop offset="1" stop-color="#2F81F7"/></linearGradient>
+</defs>
+<rect width="900" height="340" rx="18" fill="url(#bg)"/>
+<rect x="1" y="1" width="898" height="338" rx="18" fill="none" stroke="#30363D"/>
+<rect x="1" y="1" width="898" height="338" rx="18" fill="none" stroke="url(#ac)" stroke-width="2.5" stroke-dasharray="160 2316" stroke-linecap="round"><animate attributeName="stroke-dashoffset" from="2476" to="0" dur="7s" repeatCount="indefinite"/></rect>
+
+<!-- title -->
+<text x="32" y="50" class="h">CodeAtlas AI</text>
+<text x="242" y="49" class="k" fill="#3FB950">● LIVE</text>
+<text x="32" y="74" class="s">Enterprise AI engineering platform · Java 21 · Spring Boot 4 · Angular 22 · pgvector · Gemini · MCP</text>
+
+<!-- RAG pipeline -->
+<text x="32" y="110" class="k" fill="#79C0FF">HYBRID RAG WITH CITATIONS</text>
+<path class="lnk" d="M122 140H152 M260 140H290 M388 140H418 M516 140H546 M644 140H674"/>
+<path class="lnk run" stroke="#2F81F7" d="M122 140H152 M260 140H290 M388 140H418 M516 140H546 M644 140H674"/>
+<g>
+  <rect x="32" y="120" width="90" height="40" rx="10" class="node"/><text x="77" y="138" class="n" text-anchor="middle">Question</text><text x="77" y="152" class="m" text-anchor="middle">injection check</text>
+  <rect x="152" y="120" width="108" height="40" rx="10" class="node"/><text x="206" y="138" class="n" text-anchor="middle">BM25 + Vector</text><text x="206" y="152" class="m" text-anchor="middle">pgvector HNSW</text>
+  <rect x="290" y="120" width="98" height="40" rx="10" class="node"/><text x="339" y="138" class="n" text-anchor="middle">RRF fusion</text><text x="339" y="152" class="m" text-anchor="middle">k = 60</text>
+  <rect x="418" y="120" width="98" height="40" rx="10" class="node"/><text x="467" y="138" class="n" text-anchor="middle">Rerank</text><text x="467" y="152" class="m" text-anchor="middle">+ compression</text>
+  <rect x="546" y="120" width="98" height="40" rx="10" class="node" stroke="#A371F7"/><text x="595" y="138" class="n" text-anchor="middle">Gemini</text><text x="595" y="152" class="m" text-anchor="middle">gateway + fallback</text>
+  <rect x="674" y="120" width="194" height="40" rx="10" fill="#0B2A12" stroke="#3FB950"/><text x="771" y="138" class="n" text-anchor="middle">"HTTP 429 is returned [1]"</text><text x="771" y="152" class="m" text-anchor="middle">validated citations</text>
+</g>
+<circle r="4" fill="#79C0FF"><animateMotion dur="3.2s" repeatCount="indefinite" path="M77 140H771"/></circle>
+
+<!-- agents -->
+<text x="32" y="200" class="k" fill="#D2A8FF">SUPERVISED AGENTS · HUMAN APPROVAL</text>
+<path class="lnk" d="M132 230H160 M268 230H296 M404 230H432 M540 230H568"/>
+<path class="lnk run" stroke="#A371F7" d="M132 230H160 M268 230H296 M404 230H432 M540 230H568"/>
+<rect x="32" y="210" width="100" height="40" rx="10" class="node"/><text x="82" y="228" class="n" text-anchor="middle">Supervisor</text><text x="82" y="242" class="m" text-anchor="middle">plan + budgets</text>
+<rect x="160" y="210" width="108" height="40" rx="10" class="node"/><text x="214" y="228" class="n" text-anchor="middle">Issue triage</text><text x="214" y="242" class="m" text-anchor="middle">fetch · classify</text>
+<rect x="296" y="210" width="108" height="40" rx="10" class="node"/><text x="350" y="228" class="n" text-anchor="middle">RAG knowledge</text><text x="350" y="242" class="m" text-anchor="middle">search docs</text>
+<rect x="432" y="210" width="108" height="40" rx="10" fill="#2B1A0E" stroke="#F0883E"/><text x="486" y="228" class="n" text-anchor="middle">✋ Approval</text><text x="486" y="242" class="m" text-anchor="middle">post_issue_comment</text>
+<g class="pop"><rect x="568" y="210" width="110" height="40" rx="10" fill="#0B2A12" stroke="#3FB950"/><text x="623" y="228" class="n" text-anchor="middle">✓ Succeeded</text><text x="623" y="242" class="m" text-anchor="middle">traced live (SSE)</text></g>
+<circle r="4" fill="#D2A8FF"><animateMotion dur="4s" repeatCount="indefinite" keyPoints="0;0.72;0.72;1" keyTimes="0;0.5;0.75;1" calcMode="linear" path="M82 230H623"/></circle>
+
+<!-- benchmark -->
+<text x="706" y="200" class="k" fill="#7EE787">RECALL@5 · CI BENCHMARK</text>
+<g transform="translate(706,212)">
+  <text y="9" class="b">BM25</text><rect x="58" width="96" height="10" rx="5" fill="#21262D"/><rect x="58" width="0" height="10" rx="5" fill="#2F81F7"><animate attributeName="width" from="0" to="83" dur="1.4s" fill="freeze"/></rect><text x="160" y="9" class="bv">0.87</text>
+  <text y="27" class="b">Vector</text><rect x="58" y="18" width="96" height="10" rx="5" fill="#21262D"/><rect x="58" y="18" width="0" height="10" rx="5" fill="#F0883E"><animate attributeName="width" from="0" to="94" dur="1.6s" fill="freeze"/></rect><text x="160" y="27" class="bv">0.98</text>
+  <text y="45" class="b">Hybrid</text><rect x="58" y="36" width="96" height="10" rx="5" fill="#21262D"/><rect x="58" y="36" width="0" height="10" rx="5" fill="#3FB950"><animate attributeName="width" from="0" to="96" dur="1.8s" fill="freeze"/></rect><text x="160" y="45" class="bv">1.00</text>
+  <text y="63" class="b">+ rerank</text><rect x="58" y="54" width="96" height="10" rx="5" fill="#21262D"/><rect x="58" y="54" width="0" height="10" rx="5" fill="#A371F7"><animate attributeName="width" from="0" to="91" dur="2s" fill="freeze"/></rect><text x="160" y="63" class="bv">0.95</text>
+</g>
+
+<!-- footer stats -->
+<line x1="32" y1="284" x2="868" y2="284" stroke="#21262D"/>
+<g transform="translate(32,312)">
+  <text class="n">92</text><text x="22" class="b">tests in CI</text>
+  <text x="118" class="n">8</text><text x="130" class="b">agents</text>
+  <text x="196" class="n">6</text><text x="208" class="b">AI providers</text>
+  <text x="300" class="n">6</text><text x="312" class="b">MCP tools</text>
+  <text x="390" class="n">46</text><text x="410" class="b">labelled eval queries</text>
+</g>
+<text x="868" y="312" class="k" fill="url(#ac)" text-anchor="end">▶ CLICK TO TRY THE LIVE DEMO</text>
+</svg>

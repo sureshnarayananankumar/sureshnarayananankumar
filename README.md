@@ -95,8 +95,8 @@ Result: **−40% manual review effort** on the RABT platform.
 | **Angular** | Led a Next.js → Angular 22 SSR/Signals migration on RABT in 1 week (12 routes, 47 components, Lighthouse 65 → 90+) |
 | **React** | HR ATS and AssessHub front ends, DataOps AI dashboard; Redux state management |
 | **Node.js** | REST + GraphQL APIs on RABT and JSRS (p95 < 300 ms); NestJS backend for HR ATS |
-| **Spring Boot** | Microservices on Oman government platforms; AssessHub backend |
-| **Java** | Java 21 services with 55 JUnit/Mockito tests (AssessHub) |
+| **Spring Boot** | Microservices on Oman government platforms; AssessHub backend; CodeAtlas AI (Spring Boot 4.2 RAG + agent platform) |
+| **Java** | Java 21 services with 55 JUnit/Mockito tests (AssessHub); CodeAtlas AI with JUnit, Mockito and Testcontainers |
 | **SQL · MySQL** | Schema design and indexing that made JSRS dashboards 3× faster; Prisma + MySQL on HR ATS |
 
 </details>
@@ -158,6 +158,61 @@ Result: **−40% manual review effort** on the RABT platform.
 <p align="center"><img src="assets/divider.svg" width="100%" alt=""/></p>
 
 <a name="projects"></a>
+## 🛰️ Spotlight · CodeAtlas AI <sup><code>NEW</code></sup>
+
+<div align="center">
+
+<a href="https://sureshnarayananankumar.github.io/codeatlas-ai/"><img src="assets/codeatlas-banner.svg" width="100%" alt="CodeAtlas AI: hybrid RAG pipeline, supervised agents with human approval and the CI retrieval benchmark"/></a>
+
+<a href="https://sureshnarayananankumar.github.io/codeatlas-ai/"><img src="https://img.shields.io/badge/▶_Live_demo-one_click,_no_sign--up-3FB950?style=for-the-badge" alt="Live demo"/></a>
+<a href="https://github.com/sureshnarayananankumar/codeatlas-ai"><img src="https://img.shields.io/badge/Source_code-181717?style=for-the-badge&logo=github" alt="Source code"/></a>
+<a href="https://github.com/sureshnarayananankumar/codeatlas-ai/actions/workflows/ci.yml"><img src="https://github.com/sureshnarayananankumar/codeatlas-ai/actions/workflows/ci.yml/badge.svg" alt="CI status"/></a>
+
+<sub>Enterprise AI engineering platform: <b>advanced RAG</b>, <b>multi-agent AI</b>, <b>Spring Boot</b>, <b>Angular</b>, <b>MCP</b>, <b>GitHub automation</b> and <b>AI evaluation</b>.</sub>
+
+</div>
+
+<table>
+<tr>
+<td width="50%"><a href="https://sureshnarayananankumar.github.io/codeatlas-ai/"><img src="https://raw.githubusercontent.com/sureshnarayananankumar/codeatlas-ai/main/docs/screenshots/rag-search.jpg" width="100%" alt="Cited RAG answer from the live app"/></a><br/><sub>💬 <b>Cited answer</b>: hybrid retrieval → rerank → Gemini, with stage timings</sub></td>
+<td width="50%"><a href="https://sureshnarayananankumar.github.io/codeatlas-ai/"><img src="https://raw.githubusercontent.com/sureshnarayananankumar/codeatlas-ai/main/docs/screenshots/agent-approval.jpg" width="100%" alt="Agent run paused for human approval"/></a><br/><sub>✋ <b>Human in the loop</b>: the agent drafts a GitHub comment and waits for approval</sub></td>
+</tr>
+</table>
+
+<details>
+<summary><b>📊 RAG benchmark</b> · BM25 vs vector vs hybrid vs hybrid + rerank · click to expand</summary>
+<br/>
+
+Produced by a GitHub Actions workflow on 46 hand-labelled queries over a synthetic corpus. Nothing is hand-entered.
+
+| Strategy | Recall@5 | MRR | nDCG@10 | P95 latency |
+|---|---|---|---|---|
+| BM25 | 0.870 | 0.810 | 0.842 | 0.047 ms |
+| Vector | 0.978 | **0.921** | **0.937** | 0.030 ms |
+| Hybrid (RRF) | **1.000** | 0.899 | 0.923 | 0.092 ms |
+| Hybrid + rerank | 0.946 | 0.905 | 0.921 | 0.114 ms |
+
+Honest finding: on this small dataset a general-purpose cross-encoder **lowered** recall, so reranking is optional rather than always on.
+
+</details>
+
+<details>
+<summary><b>🧩 What's inside</b> · 16 modules · click to expand</summary>
+<br/>
+
+| | |
+|---|---|
+| 🔀 **Universal model gateway** | Gemini, OpenAI, Claude, OpenRouter, AWS Bedrock and Ollama behind one API: streaming, tool calling, schema-validated output, retry + fallback, token and cost metering. Keys are AES-256-GCM encrypted and never reach the browser |
+| 📚 **Advanced RAG** | Secret redaction and prompt-injection screening at ingest, BM25 + pgvector HNSW, reciprocal rank fusion, reranking, context compression, validated `[n]` citations |
+| 🤖 **8 agents** | Supervisor, issue triage, repo analysis, code review, security review, test generation, docs and RAG knowledge, with tool allow-lists, step/token/time budgets, retries, deterministic fallback and a live SSE trace |
+| 🔌 **MCP server** | Zero-dependency Java MCP server over STDIO and Streamable HTTP with 6 tools |
+| ⌨️ **Developer CLI** | `codeatlas init · index · search · explain · review · test · agent run` |
+| 🛡️ **Governance** | JWT + RBAC, multi-tenancy, rate limiting, audit log, SSRF guard, per-tenant budgets, read-only GitHub by default |
+| ✅ **Tested** | 92 tests: JUnit, Mockito, Testcontainers (Postgres + pgvector), Vitest and Playwright, plus Trivy and npm audit in CI |
+| ☁️ **Deployed** | GitHub Pages + Render + Neon + Gemini, with a one-click restricted demo account |
+
+</details>
+
 ## 🌟 Spotlight · AI-Powered Data Engineering Copilot
 
 <div align="center">
@@ -194,7 +249,8 @@ Result: **−40% manual review effort** on the RABT platform.
 
 <table>
 <tr>
-<td colspan="2" align="center"><a href="https://sureshnarayananankumar.github.io/ai-powered-data-engineering-copilot/"><img src="assets/card-de-copilot.svg" width="50%" alt="AI-Powered Data Engineering Copilot"/></a></td>
+<td width="50%"><a href="https://sureshnarayananankumar.github.io/codeatlas-ai/"><img src="assets/card-codeatlas.svg" width="100%" alt="CodeAtlas AI"/></a></td>
+<td width="50%"><a href="https://sureshnarayananankumar.github.io/ai-powered-data-engineering-copilot/"><img src="assets/card-de-copilot.svg" width="100%" alt="AI-Powered Data Engineering Copilot"/></a></td>
 </tr>
 <tr>
 <td width="50%"><a href="https://github.com/sureshnarayananankumar/dataops-ai-assistant"><img src="assets/card-dataops.svg" width="100%" alt="DataOps AI Assistant"/></a></td>
@@ -207,6 +263,31 @@ Result: **−40% manual review effort** on the RABT platform.
 </table>
 
 #### 🔎 Deep dives
+
+<details>
+<summary><b>🛰️ CodeAtlas AI</b> · enterprise RAG + multi-agent platform in Java · <a href="https://sureshnarayananankumar.github.io/codeatlas-ai/">live demo</a></summary>
+<br/>
+
+A Spring Boot 4 / Java 21 platform with an Angular 22 front end. Questions go through hybrid retrieval (BM25 + pgvector, fused with RRF, then reranked) and come back with validated citations. A supervisor plans multi-agent workflows; any side effect, like posting a GitHub comment, waits for a human to approve it, and every step streams to a live trace.
+
+```mermaid
+flowchart LR
+    Q[Question] --> G{Injection guard}
+    G --> B[BM25] & V[pgvector]
+    B --> F[RRF fusion]
+    V --> F
+    F --> R[Rerank + compress]
+    R --> L[Gemini via gateway]
+    L --> A[Answer + citations]
+    S[Supervisor] --> T[Agents + tools]
+    T --> H{✋ Human approval}
+    H --> D[Side effect, audited]
+```
+
+- **Stack:** Java 21 · Spring Boot 4.2 · Spring Security · Spring AI · PostgreSQL + pgvector · Angular 22 (Signals) · Docker · GitHub Actions
+- **Hosting:** Render (API) · Neon (Postgres) · GitHub Pages (UI) · Google Gemini. <a href="https://github.com/sureshnarayananankumar/codeatlas-ai">Source</a>.
+
+</details>
 
 <details>
 <summary><b>🧭 AI-Powered Data Engineering Copilot</b> · agentic GenAI with guardrails · <a href="https://sureshnarayananankumar.github.io/ai-powered-data-engineering-copilot/">live demo</a></summary>
@@ -281,7 +362,7 @@ flowchart LR
 <details><summary><b>Where can you work?</b></summary><br/>Chennai, Bangalore, Hyderabad, Pune or remote. Onsite, hybrid or remote all work.</details>
 <details><summary><b>What roles fit you best?</b></summary><br/>GenAI / LLM Engineer, AI Full Stack Engineer, and applied AI on regulated data (government, bilingual EN/AR).</details>
 <details><summary><b>How do you evaluate LLM output?</b></summary><br/>RAGAS metrics, LLM-as-judge scoring, hallucination guardrails and tracing with LangSmith and Langfuse, plus offline test sets for retrieval hit rate and groundedness.</details>
-<details><summary><b>Can I see a live demo?</b></summary><br/>Yes: <a href="https://sureshnarayananankumar.github.io/suresh-portfolio/">open my portfolio</a> and ask the AI copilot anything, or paste your JD into the fit analyser.</details>
+<details><summary><b>Can I see a live demo?</b></summary><br/>Yes: <a href="https://sureshnarayananankumar.github.io/codeatlas-ai/">open CodeAtlas AI</a> and click <b>Try the demo</b>, or <a href="https://sureshnarayananankumar.github.io/suresh-portfolio/">open my portfolio</a> and ask the AI copilot anything, or paste your JD into the fit analyser.</details>
 
 <p align="center"><img src="assets/divider.svg" width="100%" alt=""/></p>
 
@@ -309,7 +390,12 @@ flowchart LR
 
 <details>
 <summary><b>Q4.</b> How many suppliers use the platforms I build? &nbsp; <code>A) 1,500</code> <code>B) 7,000</code> <code>C) 18,900+</code></summary>
-<br/>✅ <b>C) 18,900+ suppliers in 117 countries</b>, across Government of Oman platforms.<br/><br/>🏆 <b>4/4?</b> You'd make a great teammate. <a href="mailto:sureshnarayanan122@gmail.com">Let's talk.</a>
+<br/>✅ <b>C) 18,900+ suppliers in 117 countries</b>, across Government of Oman platforms.
+</details>
+
+<details>
+<summary><b>Q5.</b> In CodeAtlas AI's CI benchmark, which retrieval strategy found a relevant document in the top 5 for <i>every</i> query? &nbsp; <code>A) BM25</code> <code>B) Hybrid (BM25 + vector)</code> <code>C) Hybrid + rerank</code></summary>
+<br/>✅ <b>B) Hybrid</b>, with Recall@5 = 1.00. Surprise: adding a reranker <i>lowered</i> it to 0.95 on this dataset, which is why reranking is optional. <a href="https://sureshnarayananankumar.github.io/codeatlas-ai/">Try it live →</a><br/><br/>🏆 <b>5/5?</b> You'd make a great teammate. <a href="mailto:sureshnarayanan122@gmail.com">Let's talk.</a>
 </details>
 
 ### 🌿 My career as a git log
